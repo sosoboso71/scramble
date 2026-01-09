@@ -1,0 +1,57 @@
+ body {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+/* CRONOMETRU MARE */
+#timer-panel {
+    position: absolute;
+    top: 10px;
+    width: 100%;
+    text-align: center;
+    font-size: 60px;
+    font-weight: bold;
+    color: #00eaff;
+    text-shadow: 0 0 20px #00eaff, 0 0 40px #00eaff;
+    pointer-events: none;
+}
+
+/* CASETE SCRAMBLE */
+#letters-container {
+    position: absolute;
+    top: 120px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.letter-box {
+    width: 70px;
+    height: 70px;
+    border-radius: 10px;
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* PANOU MIC SUB CASETE — LIPIT SUB ELE */
+#info-panel {
+    position: absolute;
+    top: 200px; /* chiar sub casete */
+    width: 100%;
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    color: #ff00f7;
+    text-shadow: 0 0 15px #ff00f7, 0 0 30px #ff00f7;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+}
